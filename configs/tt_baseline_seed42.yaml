@@ -1,0 +1,29 @@
+data:
+  train_images: totaltext_images/Images/Train
+  train_labels: totaltext_gt_refined/Train
+  test_images: totaltext_images/Images/Test
+  test_labels: totaltext_gt_legacy_mat/Groundtruth/Polygon/Test
+  split: totaltext_split_s42.json
+  annotation_format: totaltext
+  split_sha256: a2a0268e754925e0d1212a052fe0ee7c7f5e4837eaa2a1d83e2407df56c501e4
+  root: datasets/TotalText
+inference:
+  short_side: 800
+  stride: 32
+  resize_mode: short_side
+  normalization: official
+  is_output_polygon: true
+  bitmap_thresh: 0.3
+  box_thresh: 0.7
+  unclip_ratio: 2.0
+  approx_epsilon_ratio: 0.002
+  minimum_polygon_vertices: 4
+  minimum_side_after_unclip: 5
+  max_candidates: 1000
+  contour_retrieval: RETR_LIST
+  contour_chain: CHAIN_APPROX_SIMPLE
+  iou_threshold: 0.5
+  ignore_overlap_over_detection: 0.5
+  matching: ordered_one_to_one_strictly_above_threshold
+  aggregation: micro
+seed: 42

@@ -1,0 +1,733 @@
+{
+  "Fig5": [
+    {
+      "kind": "accepted",
+      "target": [
+        2,
+        6
+      ],
+      "words": [
+        "those",
+        "for"
+      ],
+      "parent": 4,
+      "tmax": 0.4672975540161133,
+      "tau": 0.6,
+      "base_matches": 0,
+      "final_matches": 2,
+      "matched_outputs": [
+        4,
+        5
+      ],
+      "ungated_matches": 2,
+      "ungated_boxes": 2,
+      "final_boxes": 2,
+      "roi": [
+        224,
+        88,
+        252,
+        108
+      ],
+      "bounds": [
+        77,
+        231,
+        130,
+        244
+      ],
+      "child_ids": [
+        1,
+        2
+      ],
+      "crop": [
+        0,
+        173,
+        215,
+        278
+      ],
+      "hidden_partial_gt": [],
+      "interfaces": [
+        {
+          "parent": 4,
+          "children": [
+            1,
+            2
+          ],
+          "tau": 0.6,
+          "tmax": 0.4672975540161133,
+          "tmean": 0.4347558339436849,
+          "accepted": true,
+          "points": [
+            [
+              95.60975609756098,
+              228.91304347826087
+            ],
+            [
+              95.1219512195122,
+              229.8913043478261
+            ],
+            [
+              95.1219512195122,
+              230.8695652173913
+            ],
+            [
+              94.6341463414634,
+              231.84782608695653
+            ],
+            [
+              94.6341463414634,
+              232.82608695652175
+            ],
+            [
+              94.14634146341463,
+              233.80434782608697
+            ],
+            [
+              94.14634146341463,
+              234.7826086956522
+            ]
+          ],
+          "full_span": [
+            [
+              96.05308531450974,
+              226.65892124601598
+            ],
+            [
+              93.21520736841708,
+              237.03673092789705
+            ]
+          ]
+        }
+      ],
+      "image": "img_12.jpg",
+      "split": "test",
+      "checkpoint": "exp0_r18_strong_sgd_restart_s42",
+      "checkpoint_sha256": "a18a427f34efd4d5bbed596395f76ae2c3eaf80426ae08f4fc7209b7d0f8be7e",
+      "valid_gt": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        10
+      ],
+      "gate_feature": "T_mean",
+      "gate_threshold": 0.3911
+    },
+    {
+      "kind": "accepted",
+      "target": [
+        0,
+        1
+      ],
+      "words": [
+        "giordano",
+        "ladies"
+      ],
+      "parent": 1,
+      "tmax": 0.48334071040153503,
+      "tau": 0.5,
+      "base_matches": 0,
+      "final_matches": 2,
+      "matched_outputs": [
+        1,
+        2
+      ],
+      "ungated_matches": 2,
+      "ungated_boxes": 2,
+      "final_boxes": 2,
+      "roi": [
+        96,
+        848,
+        120,
+        872
+      ],
+      "bounds": [
+        767,
+        70,
+        949,
+        156
+      ],
+      "child_ids": [
+        1,
+        2
+      ],
+      "crop": [
+        637,
+        23,
+        1026,
+        213
+      ],
+      "hidden_partial_gt": [],
+      "interfaces": [
+        {
+          "parent": 1,
+          "children": [
+            1,
+            2
+          ],
+          "tau": 0.5,
+          "tmax": 0.48334071040153503,
+          "tmean": 0.45821746190388996,
+          "accepted": true,
+          "points": [
+            [
+              838.0487804878048,
+              102.71739130434783
+            ],
+            [
+              837.560975609756,
+              103.69565217391305
+            ],
+            [
+              837.560975609756,
+              104.67391304347827
+            ],
+            [
+              838.0487804878048,
+              105.65217391304348
+            ],
+            [
+              838.0487804878048,
+              107.60869565217392
+            ],
+            [
+              838.5365853658536,
+              108.58695652173913
+            ]
+          ],
+          "full_span": [
+            [
+              837.2819671052864,
+              100.57418677066272
+            ],
+            [
+              838.8521087933003,
+              110.97196996696617
+            ]
+          ]
+        }
+      ],
+      "image": "img_157.jpg",
+      "split": "test",
+      "checkpoint": "exp0_r18_strong_sgd_restart_s42",
+      "checkpoint_sha256": "a18a427f34efd4d5bbed596395f76ae2c3eaf80426ae08f4fc7209b7d0f8be7e",
+      "valid_gt": [
+        0,
+        1,
+        2
+      ],
+      "gate_feature": "T_mean",
+      "gate_threshold": 0.3911
+    },
+    {
+      "kind": "rejected",
+      "target": [
+        4
+      ],
+      "words": [
+        "Boerien"
+      ],
+      "parent": 5,
+      "tmax": 0.37392762303352356,
+      "tau": 0.8,
+      "base_matches": 1,
+      "final_matches": 1,
+      "matched_outputs": [
+        0
+      ],
+      "ungated_matches": 0,
+      "ungated_boxes": 2,
+      "final_boxes": 1,
+      "roi": [
+        528,
+        124,
+        556,
+        148
+      ],
+      "bounds": [
+        114,
+        518,
+        173,
+        564
+      ],
+      "child_ids": [
+        1,
+        2
+      ],
+      "crop": [
+        0,
+        412,
+        389,
+        602
+      ],
+      "hidden_partial_gt": [
+        0
+      ],
+      "interfaces": [
+        {
+          "parent": 5,
+          "children": [
+            1,
+            2
+          ],
+          "tau": 0.8,
+          "tmax": 0.37392762303352356,
+          "tmean": 0.347856471935908,
+          "accepted": false,
+          "points": [
+            [
+              132.1951219512195,
+              527.2826086956521
+            ],
+            [
+              132.6829268292683,
+              528.2608695652174
+            ],
+            [
+              132.6829268292683,
+              529.2391304347826
+            ],
+            [
+              133.17073170731706,
+              530.2173913043479
+            ],
+            [
+              134.14634146341464,
+              531.195652173913
+            ],
+            [
+              134.6341463414634,
+              532.1739130434783
+            ],
+            [
+              134.6341463414634,
+              533.1521739130435
+            ],
+            [
+              135.1219512195122,
+              534.1304347826087
+            ],
+            [
+              134.6341463414634,
+              535.1086956521739
+            ]
+          ],
+          "full_span": [
+            [
+              130.9260668108718,
+              525.1876550286709
+            ],
+            [
+              135.98619602289781,
+              536.3135756680082
+            ]
+          ]
+        }
+      ],
+      "image": "img_70.jpg",
+      "split": "test",
+      "checkpoint": "exp0_r18_strong_sgd_restart_s42",
+      "checkpoint_sha256": "a18a427f34efd4d5bbed596395f76ae2c3eaf80426ae08f4fc7209b7d0f8be7e",
+      "valid_gt": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "gate_feature": "T_mean",
+      "gate_threshold": 0.3911
+    },
+    {
+      "kind": "rejected",
+      "target": [
+        1
+      ],
+      "words": [
+        "TOPSHOP"
+      ],
+      "parent": 3,
+      "tmax": 0.3247152268886566,
+      "tau": 0.8,
+      "base_matches": 1,
+      "final_matches": 1,
+      "matched_outputs": [
+        3
+      ],
+      "ungated_matches": 0,
+      "ungated_boxes": 2,
+      "final_boxes": 1,
+      "roi": [
+        180,
+        632,
+        212,
+        652
+      ],
+      "bounds": [
+        590,
+        190,
+        676,
+        202
+      ],
+      "child_ids": [
+        1,
+        2
+      ],
+      "crop": [
+        534,
+        151,
+        702,
+        233
+      ],
+      "hidden_partial_gt": [
+        0
+      ],
+      "interfaces": [
+        {
+          "parent": 3,
+          "children": [
+            1,
+            2
+          ],
+          "tau": 0.8,
+          "tmax": 0.3247152268886566,
+          "tmean": 0.30452094102899235,
+          "accepted": false,
+          "points": [
+            [
+              626.829268292683,
+              186.84782608695653
+            ],
+            [
+              626.3414634146342,
+              187.82608695652175
+            ],
+            [
+              626.3414634146342,
+              188.80434782608697
+            ],
+            [
+              625.8536585365854,
+              189.7826086956522
+            ],
+            [
+              625.8536585365854,
+              190.7608695652174
+            ],
+            [
+              625.8536585365854,
+              191.73913043478262
+            ],
+            [
+              625.3658536585366,
+              192.71739130434784
+            ],
+            [
+              625.3658536585366,
+              193.69565217391303
+            ],
+            [
+              624.8780487804878,
+              194.67391304347825
+            ],
+            [
+              624.8780487804878,
+              195.65217391304347
+            ]
+          ],
+          "full_span": [
+            [
+              626.7402953261435,
+              184.55332256523806
+            ],
+            [
+              623.7799594266825,
+              197.92342379596278
+            ]
+          ]
+        }
+      ],
+      "image": "img_158.jpg",
+      "split": "test",
+      "checkpoint": "exp0_r18_strong_sgd_restart_s42",
+      "checkpoint_sha256": "a18a427f34efd4d5bbed596395f76ae2c3eaf80426ae08f4fc7209b7d0f8be7e",
+      "valid_gt": [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      "gate_feature": "T_mean",
+      "gate_threshold": 0.3911
+    },
+    {
+      "kind": "failure",
+      "target": [
+        3,
+        4
+      ],
+      "words": [
+        "MARINA",
+        "LINK"
+      ],
+      "failed_gt": [
+        3
+      ],
+      "failure_box": 4,
+      "selection": "covers >50% of at least 2 valid GT polygons and misses at least one",
+      "crop": [
+        457,
+        13,
+        836,
+        198
+      ],
+      "hidden_partial_gt": [
+        1
+      ],
+      "interfaces": [],
+      "image": "img_107.jpg",
+      "split": "test",
+      "checkpoint": "exp0_r18_strong_sgd_restart_s42",
+      "checkpoint_sha256": "a18a427f34efd4d5bbed596395f76ae2c3eaf80426ae08f4fc7209b7d0f8be7e",
+      "valid_gt": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gate_feature": "T_mean",
+      "gate_threshold": 0.3911
+    }
+  ],
+  "Fig3": {
+    "kind": "accepted",
+    "target": [
+      2,
+      6
+    ],
+    "words": [
+      "those",
+      "for"
+    ],
+    "parent": 4,
+    "tmax": 0.4672975540161133,
+    "tau": 0.6,
+    "base_matches": 0,
+    "final_matches": 2,
+    "matched_outputs": [
+      4,
+      5
+    ],
+    "ungated_matches": 2,
+    "ungated_boxes": 2,
+    "final_boxes": 2,
+    "roi": [
+      224,
+      88,
+      252,
+      108
+    ],
+    "bounds": [
+      77,
+      231,
+      130,
+      244
+    ],
+    "child_ids": [
+      1,
+      2
+    ],
+    "crop": [
+      53,
+      208,
+      147,
+      261
+    ],
+    "hidden_partial_gt": [],
+    "interfaces": [
+      {
+        "parent": 4,
+        "children": [
+          1,
+          2
+        ],
+        "tau": 0.6,
+        "tmax": 0.4672975540161133,
+        "accepted": true,
+        "points": [
+          [
+            95.60975609756098,
+            228.91304347826087
+          ],
+          [
+            95.1219512195122,
+            229.8913043478261
+          ],
+          [
+            95.1219512195122,
+            230.8695652173913
+          ],
+          [
+            94.6341463414634,
+            231.84782608695653
+          ],
+          [
+            94.6341463414634,
+            232.82608695652175
+          ],
+          [
+            94.14634146341463,
+            233.80434782608697
+          ],
+          [
+            94.14634146341463,
+            234.7826086956522
+          ]
+        ],
+        "full_span": [
+          [
+            96.05308531450974,
+            226.65892124601598
+          ],
+          [
+            93.21520736841708,
+            237.03673092789705
+          ]
+        ]
+      }
+    ],
+    "image": "img_12.jpg",
+    "split": "test",
+    "checkpoint": "exp0_r18_strong_sgd_restart_s42",
+    "checkpoint_sha256": "a18a427f34efd4d5bbed596395f76ae2c3eaf80426ae08f4fc7209b7d0f8be7e",
+    "valid_gt": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      10
+    ]
+  },
+  "Fig1": {
+    "kind": "accepted",
+    "target": [
+      0,
+      1
+    ],
+    "words": [
+      "giordano",
+      "ladies"
+    ],
+    "parent": 1,
+    "tmax": 0.48334071040153503,
+    "tau": 0.5,
+    "base_matches": 0,
+    "final_matches": 2,
+    "matched_outputs": [
+      1,
+      2
+    ],
+    "ungated_matches": 2,
+    "ungated_boxes": 2,
+    "final_boxes": 2,
+    "roi": [
+      96,
+      848,
+      120,
+      872
+    ],
+    "bounds": [
+      767,
+      70,
+      949,
+      156
+    ],
+    "child_ids": [
+      1,
+      2
+    ],
+    "crop": [
+      683,
+      23,
+      979,
+      213
+    ],
+    "hidden_partial_gt": [],
+    "interfaces": [
+      {
+        "parent": 1,
+        "children": [
+          1,
+          2
+        ],
+        "tau": 0.5,
+        "tmax": 0.48334071040153503,
+        "accepted": true,
+        "points": [
+          [
+            838.0487804878048,
+            102.71739130434783
+          ],
+          [
+            837.560975609756,
+            103.69565217391305
+          ],
+          [
+            837.560975609756,
+            104.67391304347827
+          ],
+          [
+            838.0487804878048,
+            105.65217391304348
+          ],
+          [
+            838.0487804878048,
+            107.60869565217392
+          ],
+          [
+            838.5365853658536,
+            108.58695652173913
+          ]
+        ],
+        "full_span": [
+          [
+            837.2819671052864,
+            100.57418677066272
+          ],
+          [
+            838.8521087933003,
+            110.97196996696617
+          ]
+        ]
+      }
+    ],
+    "image": "img_157.jpg",
+    "split": "test",
+    "checkpoint": "exp0_r18_strong_sgd_restart_s42",
+    "checkpoint_sha256": "a18a427f34efd4d5bbed596395f76ae2c3eaf80426ae08f4fc7209b7d0f8be7e",
+    "valid_gt": [
+      0,
+      1,
+      2
+    ]
+  },
+  "selection_lock_sha256": "8110f6c660f16180d8c484892213a58b4c76ed3a3e30e9226999ebb22264bddb",
+  "tau_grid": [
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "gate": 0.4263,
+  "main_gate": {
+    "feature": "T_mean",
+    "threshold": 0.3911,
+    "a_min": 0.1
+  }
+}

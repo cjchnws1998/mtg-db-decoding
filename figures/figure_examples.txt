@@ -1,0 +1,45 @@
+M+TG example ledger
+Main gate: T_mean >= 0.3911; T_max shown as a comparison only.
+T_mean is the arithmetic mean of T over all pixels of the corresponding interface band.
+Fig. 3 uses a half-text-height crop margin. Fig. 5 interface lines span the matched output height plus 1 px at each end.
+
+Fig. 1 | img_157.jpg (test) | giordano / ladies
+  Model: baseline_seed42 (exp0_r18_strong_sgd_restart_s42)
+  Accepted: 1 | T_mean=0.458217462, T_max=0.483340710, tau=0.5
+  Rejected: 0 | none
+
+Fig. 3 | img_12.jpg (test) | for / those
+  Model: baseline_seed42 (exp0_r18_strong_sgd_restart_s42)
+  Accepted: 1 | T_mean=0.434755834, T_max=0.467297554, tau=0.6
+  Rejected: 0 | none
+
+Fig. 5 row 1 | img_12.jpg (test) | those / for
+  Model: baseline_seed42 (exp0_r18_strong_sgd_restart_s42)
+  Gate: T_mean >= 0.3911; T_max >= 0.4263 shown only as comparison
+  Accepted: 1 | T_mean=0.434755834, T_max=0.467297554, tau=0.6
+  Rejected: 0 | none
+
+Fig. 5 row 2 | img_157.jpg (test) | giordano / ladies
+  Model: baseline_seed42 (exp0_r18_strong_sgd_restart_s42)
+  Gate: T_mean >= 0.3911; T_max >= 0.4263 shown only as comparison
+  Accepted: 1 | T_mean=0.458217462, T_max=0.483340710, tau=0.5
+  Rejected: 0 | none
+
+Fig. 5 row 3 | img_70.jpg (test) | Boerien
+  Model: baseline_seed42 (exp0_r18_strong_sgd_restart_s42)
+  Gate: T_mean >= 0.3911; T_max >= 0.4263 shown only as comparison
+  Accepted: 0 | none
+  Rejected: 1 | T_mean=0.347856472, T_max=0.373927623, tau=0.8
+
+Fig. 5 row 4 | img_158.jpg (test) | TOPSHOP
+  Model: baseline_seed42 (exp0_r18_strong_sgd_restart_s42)
+  Gate: T_mean >= 0.3911; T_max >= 0.4263 shown only as comparison
+  Accepted: 0 | none
+  Rejected: 1 | T_mean=0.304520941, T_max=0.324715227, tau=0.8
+
+Fig. 5 row 5 | img_107.jpg (test) | MARINA / LINK
+  Model: baseline_seed42 (exp0_r18_strong_sgd_restart_s42)
+  Gate: T_mean >= 0.3911; T_max >= 0.4263 shown only as comparison
+  Accepted: 0 | none
+  Rejected: 0 | none
+

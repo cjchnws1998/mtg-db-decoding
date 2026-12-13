@@ -1,0 +1,4 @@
+﻿feature,threshold,correct_retained,wrong_retained,objective,total_correct,total_wrong
+T_mean,0.39114343126614887,133,71,62,186,197
+T_p90,0.4102274477481842,133,74,59,186,197
+T_max,0.4263419210910797,119,68,51,186,197

@@ -1,0 +1,6 @@
+git init -b main
+git add .
+git diff --cached --stat
+git commit -m "Prepare M+TG decoding code and reproducibility artifacts"
+git remote add origin https://github.com/cjchnws1998/mtg-db-decoding.git
+git push -u origin main

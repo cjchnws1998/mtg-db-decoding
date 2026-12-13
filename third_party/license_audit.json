@@ -1,0 +1,8 @@
+{
+ "dependency": "https://github.com/MhLiao/DB",
+ "commit": "65ca77a0bcfbd7114b916cf8a1e9ca85114286ce",
+ "upstream_license_paths": [],
+ "distribution": "external clone only, ignored by Git",
+ "vendored_DB_source_files": 0,
+ "compatibility_patch": "scripts/upstream_numpy.patch"
+}

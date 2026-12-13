@@ -1,0 +1,25 @@
+data:
+  train_images: train
+  train_labels: train
+  test_images: test
+  test_labels: test
+  split: td500tr_split_s42.json
+  annotation_format: td500
+  split_sha256: 96e410a5d5ca32cacf4bdfd1b33eb764dadce07f36ce5d0051f0ca45152269a0
+  root: datasets/MSRA-TD500
+inference:
+  short_side: 736
+  stride: 32
+  bitmap_thresh: 0.3
+  box_thresh: 0.5
+  unclip_ratio: 1.5
+  max_candidates: 1000
+  minimum_side_before_unclip: 3
+  minimum_side_after_unclip: 5
+  iou_threshold: 0.5
+  ignore_overlap_over_detection: 0.5
+  matching: ordered_one_to_one_strictly_above_threshold
+  aggregation: micro
+  normalization: official
+  resize_mode: height
+seed: 42

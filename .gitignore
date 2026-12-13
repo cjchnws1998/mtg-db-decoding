@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env*
+datasets/
+weights/
+runs/
+figures/out/
+figures/source_data/*.npz
+*.pt
+*.pth
+*.zip
+third_party/DB/
+third_party/DB_check_backup/

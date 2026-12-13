@@ -1,0 +1,93 @@
+{
+  "exp0_r18_strong_sgd_restart_s42": {
+    "dataset": "ic15",
+    "head": "Std",
+    "seed": 42,
+    "config": "configs/std_seed42.yaml",
+    "sha256": "a18a427f34efd4d5bbed596395f76ae2c3eaf80426ae08f4fc7209b7d0f8be7e"
+  },
+  "ic15_baseline_seed1": {
+    "dataset": "ic15",
+    "head": "Std",
+    "seed": 1,
+    "config": "configs/std_seed1.yaml",
+    "sha256": "b2c72dad7c3b69805219c55b38a22c2f260098391b4602bd1b251035200f6e02"
+  },
+  "ic15_baseline_seed2": {
+    "dataset": "ic15",
+    "head": "Std",
+    "seed": 2,
+    "config": "configs/std_seed2.yaml",
+    "sha256": "d5a44b56eb0b5bc4410d5a47c3bdecc34e1139b1b227962806de0cd05d5de2d7"
+  },
+  "ic15_exp2_self_gate_s42": {
+    "dataset": "ic15",
+    "head": "PG",
+    "seed": 42,
+    "config": "configs/pg_seed42.yaml",
+    "sha256": "6306d3eab0ce095fe07e6824bd2cf6be9a5abb5545bf027c9fffbdba8897f77e"
+  },
+  "ic15_self_gate_seed1": {
+    "dataset": "ic15",
+    "head": "PG",
+    "seed": 1,
+    "config": "configs/pg_seed1.yaml",
+    "sha256": "6305e173ca9f663673f7c4fedb0deacc5f76277d2e69596f1e65d3ba0f09c9bd"
+  },
+  "ic15_self_gate_seed2": {
+    "dataset": "ic15",
+    "head": "PG",
+    "seed": 2,
+    "config": "configs/pg_seed2.yaml",
+    "sha256": "64cfa88fdd6fe157cf5b5b47c4e947510b0d83cd728885fc57996aeb9a70c539"
+  },
+  "exp2_strong_t2p_s42": {
+    "dataset": "ic15",
+    "head": "TBG",
+    "seed": 42,
+    "config": "configs/tbg_seed42.yaml",
+    "sha256": "ef47a1a1a0e993bc8bfd3900aff751fc3fe8a916de5f599d47955feac472ff50"
+  },
+  "ic15_t2p_bg_seed1": {
+    "dataset": "ic15",
+    "head": "TBG",
+    "seed": 1,
+    "config": "configs/tbg_seed1.yaml",
+    "sha256": "42d19a146e2bb75a5ef70c54826e40878f84ab39bf00fca80110f2ece519461e"
+  },
+  "ic15_t2p_bg_seed2": {
+    "dataset": "ic15",
+    "head": "TBG",
+    "seed": 2,
+    "config": "configs/tbg_seed2.yaml",
+    "sha256": "180910819bc214380b14fcb275ccaa423675f95b6830f4e8836b2f47a73e772d"
+  },
+  "tt_baseline_seed42": {
+    "dataset": "totaltext",
+    "head": "Std",
+    "seed": 42,
+    "config": "configs/tt_baseline_seed42.yaml",
+    "sha256": "2c2c3df28e38e785b75ce9586aad5afb530f19abc302057b68bc1578be9bd872"
+  },
+  "tt_self_gate_seed42": {
+    "dataset": "totaltext",
+    "head": "PG",
+    "seed": 42,
+    "config": "configs/tt_self_gate_seed42.yaml",
+    "sha256": "ceeb9ad9d9014c4e01d54409f661ac11e2d121c0764622cbc6ef27d3c2841390"
+  },
+  "tt_t2p_bg_seed42": {
+    "dataset": "totaltext",
+    "head": "TBG",
+    "seed": 42,
+    "config": "configs/tt_t2p_bg_seed42.yaml",
+    "sha256": "7c8354fd2f00da97d22dbdf857b3fcbd183964b0253329f8ce595460b02237a2"
+  },
+  "td500tr_baseline": {
+    "dataset": "td500",
+    "head": "Std",
+    "seed": 42,
+    "config": "configs/td500tr_baseline.yaml",
+    "sha256": "076cc30ac749e7de58a1069bb35bdb311b86bbd1331702a62d7ebab6d267d246"
+  }
+}

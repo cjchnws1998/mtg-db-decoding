@@ -1,0 +1,12 @@
+torch==2.7.1+cu118
+torchvision==0.22.1+cu118
+numpy==2.2.6
+scipy==1.15.3
+shapely==2.1.2
+pyclipper==1.4.0
+PyYAML==6.0.4
+Pillow==12.3.0
+matplotlib==3.10.6
+opencv-python-headless==4.10.0.84
+anyconfig==0.14.0
+munch==4.0.0

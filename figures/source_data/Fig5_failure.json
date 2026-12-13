@@ -1,0 +1,40 @@
+{
+  "kind": "failure",
+  "target": [
+    3,
+    4
+  ],
+  "words": [
+    "MARINA",
+    "LINK"
+  ],
+  "failed_gt": [
+    3
+  ],
+  "failure_box": 4,
+  "selection": "covers >50% of at least 2 valid GT polygons and misses at least one",
+  "crop": [
+    457,
+    13,
+    836,
+    198
+  ],
+  "hidden_partial_gt": [
+    1
+  ],
+  "interfaces": [],
+  "image": "img_107.jpg",
+  "split": "test",
+  "checkpoint": "exp0_r18_strong_sgd_restart_s42",
+  "checkpoint_sha256": "a18a427f34efd4d5bbed596395f76ae2c3eaf80426ae08f4fc7209b7d0f8be7e",
+  "valid_gt": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ]
+}

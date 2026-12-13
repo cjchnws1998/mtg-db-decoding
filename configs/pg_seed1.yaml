@@ -1,0 +1,113 @@
+experiment: IC15_self_gate_seed1
+status: approved
+seed: 1
+data:
+  root: datasets/ICDAR2015
+  train_images: ch4_training_images
+  train_labels: ch4_training_localization_transcription_gt
+  test_images: ch4_test_images
+  test_labels: ch4_test_localization_transcription_gt
+  split: icdar2015_split.json
+  size: 640
+  shrink_ratio: 0.4
+  threshold_min: 0.3
+  threshold_max: 0.7
+  scale_range:
+  - 0.5
+  - 2.0
+  rotation: 10
+  crop_mode: text_preserving
+  crop_max_tries: 50
+  crop_min_side_ratio: 0.1
+  normalization: official
+  horizontal_flip_probability: 0.5
+  train_images_count: 900
+  validation_images_count: 100
+  official_test_images_count: 500
+  test_split_name: icdar2015_official_test
+  evaluation_protocol: unified_quadrilateral_iou_gt_0.5
+  split_seed: 42
+model:
+  backbone: resnet18
+  pretrained: false
+  inner_channels: 256
+  k: 50
+  use_asf: true
+  asf_init: default
+  dcn: true
+  dcn_stages:
+  - layer2
+  - layer3
+  - layer4
+  dcn_convs_per_basic_block:
+  - conv2
+  head_init: legacy
+  normalize_asf_scores: false
+  verified_model_source_sha256: aa27c404f7695632813c9618669a402bcb2a694fb30e74de127d1528032936de
+  author_checkpoint: weights/synthtext_pretrained_res18_dcn_fpn_scale_spatial
+  author_sha256: 18ad3d16684c115f4c4d56b08b215fcd1912d4aa4927826017fb4f8adab03c14
+  wfem: false
+  strip_asf: false
+  t2p_alpha:
+    initial_value: 0.1
+    weight_decay: 0.0
+  t2p_source_sha256: cee5824bfed26f2c582ee3420ec81f51cb30f39e326f79f17d2e0afdb0aa2df2
+  t2p_mechanism: self_gate
+  t2p_mechanism_sha256: faf90ee7752248fda370c6423c0c34a3ffdbf7f57f2e1d42d7a029bb52b7238d
+loss:
+  alpha: 5.0
+  beta: 10.0
+  negative_ratio: 3
+  ohem_mode: batch
+train:
+  batch_size: 8
+  epochs: 200
+  batches_per_epoch: 113
+  max_optimizer_steps: 22600
+  optimizer: SGD
+  lr: 0.005
+  weight_decay: 0.0001
+  precision: fp32
+  amp: false
+  tf32: false
+  cudnn_benchmark: false
+  cudnn_deterministic: true
+  deterministic_algorithms: warn_only
+  cublas_workspace_config: :4096:8
+  workers: 2
+  drop_last: false
+  wall_clock_cap_hours: 24
+  schedule: linear_warmup_poly
+  validate_every_epochs: 10
+  checkpoint_every_epochs: 10
+  selection: highest_val_hmean_then_earliest_epoch
+  official_test: after_both_200_epoch_runs
+  validation_fuse:
+    epoch: 30
+    min_hmean: 0.5
+  momentum: 0.9
+  warmup_steps: 500
+  warmup_start_lr: 0.0005
+  poly_power: 0.9
+  evaluate_last: true
+inference:
+  short_side: 736
+  stride: 32
+  bitmap_thresh: 0.3
+  box_thresh: 0.55
+  unclip_ratio: 1.5
+  max_candidates: 1000
+  minimum_side_before_unclip: 3
+  minimum_side_after_unclip: 5
+  iou_threshold: 0.5
+  ignore_overlap_over_detection: 0.5
+  matching: ordered_one_to_one_strictly_above_threshold
+  aggregation: micro
+  normalization: official
+benchmark:
+  precision: fp32
+  warmup: 30
+  iterations: 100
+  batch_size: 1
+  scope: device_resident_input_probability_forward_only
+  flops_convention: conv_and_transposed_conv_macs_times_2_including_dcn_offset_mask_projection_excluding_sampling
